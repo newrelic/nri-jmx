@@ -1,6 +1,6 @@
 module github.com/newrelic/nri-jmx/internal/tools
 
-go 1.27.4
+go 1.27.5
 
 require github.com/josephspurrier/goversioninfo v1.7.0
 
