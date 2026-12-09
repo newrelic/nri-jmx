@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+### security
+- Bumped golang.org/x/text to v0.41.0 to fix CVE-2026-56851
+- Bumped github.com/klauspost/compress to v1.20.2 to fix GO-2026-6865
+
 ## v3.19.3 - 2026-11-19
 
 ### ⛓️ Dependencies
