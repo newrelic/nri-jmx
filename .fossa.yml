@@ -1,0 +1,9 @@
+version: 3
+
+# tools/ and internal/tools/ are separate Go modules (golangci-lint, goversioninfo
+# pinned via tools.go). They are used only during development, CI linting and
+# release builds and are not linked into the nri-jmx binary.
+paths:
+  exclude:
+    - ./tools/
+    - ./internal/tools/
